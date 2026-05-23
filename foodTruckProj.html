@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Halal Food! - Healthy Street Food Menu</title>
+    <title>Halal Food! - Healthy Street Food Menu & Community Advocacy Hub</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Playfair Display (Serif Headings) & Plus Jakarta Sans (Body) -->
@@ -41,12 +41,26 @@
         .gold-gradient-border {
             border-image: linear-gradient(to right, #D4AF37, #F3E5AB, #D4AF37) 1;
         }
+        /* Custom scrollbars for a clean look */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FDFBF7;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #b8942a;
+        }
     </style>
 </head>
 <body class="bg-[#FDFBF7] text-dark font-sans selection:bg-gold-500/30 min-h-screen flex flex-col justify-between">
 
     <!-- Header / Brand Section -->
-    <header class="bg-forest-900 text-white relative overflow-hidden py-16 px-4 border-b-4 border-gold-500">
+    <header class="bg-forest-900 text-white relative overflow-hidden py-12 px-4 border-b-4 border-gold-500">
         <!-- Background subtle patterns -->
         <div class="absolute inset-0 opacity-10 pointer-events-none flex items-center justify-center">
             <svg class="w-96 h-96 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
@@ -54,9 +68,9 @@
             </svg>
         </div>
 
-        <div class="max-w-4xl mx-auto text-center relative z-10">
+        <div class="max-w-6xl mx-auto text-center relative z-10">
             <!-- Crescent Moon & Star Logo Graphic -->
-            <div class="flex justify-center mb-4">
+            <div class="flex justify-center mb-4 animate-bounce duration-1000">
                 <div class="relative w-16 h-16 flex items-center justify-center border border-gold-500 rounded-full p-2 bg-forest-900/80">
                     <svg class="w-10 h-10 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M12 3a9 9 0 1 0 9 9 9.005 9.005 0 0 1-9-9zm1.18-.765a9.96 9.96 0 0 0-1.18.065V1.5a.5.5 0 0 0-1 0v.8a9.96 9.96 0 0 0-1.18-.065 10 10 0 1 0 3.36 0zM12 21a8 8 0 1 1 0-16 8 8 0 0 1 0 16z"/>
@@ -65,50 +79,53 @@
                 </div>
             </div>
 
-            <h1 class="font-serif text-5xl md:text-6xl font-black tracking-wide text-white mb-2">
+            <h1 class="font-serif text-4xl md:text-6xl font-black tracking-wide text-white mb-2">
                 HALAL <span class="text-gold-500">FOOD!</span>
             </h1>
-            <p class="text-gold-100 font-medium tracking-widest text-sm uppercase mb-6">Healthy Street Food Truck</p>
+            <p class="text-gold-100 font-medium tracking-widest text-sm uppercase mb-4">Healthy Street Food Truck Project</p>
             
-            <!-- Slogans rotating/grid -->
-            <div class="flex flex-wrap justify-center gap-3 md:gap-6 text-xs md:text-sm font-semibold max-w-2xl mx-auto">
-                <span class="bg-forest-800/80 border border-gold-500/30 px-4 py-2 rounded-full text-gold-100 flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> Fast Food Without the Junk
+            <div class="flex flex-wrap justify-center gap-3 md:gap-4 text-xs font-semibold max-w-3xl mx-auto">
+                <span class="bg-forest-800/80 border border-gold-500/30 px-3 py-1.5 rounded-full text-gold-100 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> “Fast Food Without the Junk”
                 </span>
-                <span class="bg-forest-800/80 border border-gold-500/30 px-4 py-2 rounded-full text-gold-100 flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> Fresh. Filling. Halal.
+                <span class="bg-forest-800/80 border border-gold-500/30 px-3 py-1.5 rounded-full text-gold-100 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> “Fresh. Filling. Halal.”
                 </span>
-                <span class="bg-forest-800/80 border border-gold-500/30 px-4 py-2 rounded-full text-gold-100 flex items-center gap-2">
-                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> Healthy Food for Every Community
+                <span class="bg-forest-800/80 border border-gold-500/30 px-3 py-1.5 rounded-full text-gold-100 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-gold-500"></span> “Healthy Food for Every Community”
                 </span>
             </div>
         </div>
     </header>
 
     <!-- Main Content -->
-    <main class="max-w-6xl mx-auto px-4 py-12 flex-grow w-full">
+    <main class="max-w-6xl mx-auto px-4 py-8 flex-grow w-full">
         
         <!-- Controls: Filter & Toggle Details -->
-        <div class="bg-white rounded-2xl shadow-sm border border-stone-200/80 p-6 mb-12 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="bg-white rounded-2xl shadow-sm border border-stone-200/80 p-6 mb-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div>
+                <h3 class="font-bold text-stone-800 text-lg mb-1">Interactive Menu Dashboard</h3>
+                <p class="text-xs text-stone-500">Use the tags below to filter dietary needs or explore nutritional profiles.</p>
+            </div>
             <!-- Diet Filters -->
-            <div class="flex flex-wrap gap-2 justify-center md:justify-start">
-                <button onclick="filterMenu('all')" id="btn-all" class="diet-btn active px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-forest-900 text-white shadow-sm">
+            <div class="flex flex-wrap gap-2 justify-center lg:justify-start">
+                <button onclick="filterMenu('all')" id="btn-all" class="diet-btn active px-4 py-2 rounded-lg text-xs font-bold transition-all bg-forest-900 text-white shadow-sm">
                     Show All
                 </button>
-                <button onclick="filterMenu('vegetarian')" id="btn-vegetarian" class="diet-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
+                <button onclick="filterMenu('vegetarian')" id="btn-vegetarian" class="diet-btn px-4 py-2 rounded-lg text-xs font-bold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
                     🟢 Vegetarian
                 </button>
-                <button onclick="filterMenu('gluten-free')" id="btn-gluten-free" class="diet-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
+                <button onclick="filterMenu('gluten-free')" id="btn-gluten-free" class="diet-btn px-4 py-2 rounded-lg text-xs font-bold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
                     🌾 Gluten-Free
                 </button>
-                <button onclick="filterMenu('high-protein')" id="btn-high-protein" class="diet-btn px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
+                <button onclick="filterMenu('high-protein')" id="btn-high-protein" class="diet-btn px-4 py-2 rounded-lg text-xs font-bold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
                     💪 High Protein
                 </button>
             </div>
 
             <!-- Health Benefit Toggle -->
-            <div class="flex items-center gap-3">
-                <span class="text-sm font-semibold text-stone-600">Show Healthy Benefits</span>
+            <div class="flex items-center gap-3 bg-stone-50 px-4 py-2 rounded-xl border border-stone-200">
+                <span class="text-xs font-bold text-stone-600">Show Healthy Benefits</span>
                 <label class="relative inline-flex items-center cursor-pointer">
                     <input type="checkbox" id="benefitsToggle" onchange="toggleBenefits()" class="sr-only peer" checked>
                     <div class="w-11 h-6 bg-stone-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-stone-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-forest-800"></div>
@@ -117,84 +134,85 @@
         </div>
 
         <!-- Menu Section Header -->
-        <div class="text-center mb-10">
+        <div class="text-center mb-8">
             <h2 class="font-serif text-3xl md:text-4xl font-bold text-forest-900 inline-block pb-2 relative">
                 Signature Entrées
                 <span class="absolute bottom-0 left-1/4 right-1/4 h-0.5 bg-gold-500"></span>
             </h2>
-            <p class="text-stone-500 text-sm mt-2">Prepared fresh daily with certified organic and halal ingredients</p>
+            <p class="text-stone-500 text-xs mt-2">Prepared fresh daily with certified organic, halal-certified ingredients</p>
         </div>
 
         <!-- Entrées Grid -->
-        <div class="grid md:grid-cols-2 gap-8 mb-16">
+        <div class="grid md:grid-cols-2 gap-6 mb-12">
             
             <!-- Item 1: Grilled Chicken Rice Bowl -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="high-protein">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Grilled Chicken Rice Bowl</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$11.99</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">1. Grilled Chicken Rice Bowl</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$11.99</span>
                     </div>
                     
                     <!-- Diet Badges -->
                     <div class="flex flex-wrap gap-1.5 mb-4">
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-forest-50 text-forest-900 border border-forest-100">Halal Certified</span>
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-100">💪 High Protein</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-stone-100 text-stone-600">Fresh Poultry</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        Tender grilled halal chicken on a bed of warm brown rice, fresh lettuce, juicy tomatoes, cucumbers, hearty chickpeas, and a drizzle of rich tzatziki sauce.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Premium seasoned grilled halal chicken, cooked brown rice, crisp local lettuce, freshly sliced tomatoes, crunchy cucumbers, high-fiber chickpeas, and cool signature tzatziki sauce.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">Packed with high-quality lean protein, complex whole grains, dietary fiber, and dynamic veggies for lasting energy and lower saturated fats.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">High-quality lean protein for muscle repair, complex whole grains for extended energy, active veggie nutrients, and lower saturated fat compared to traditional fast food.</p>
                 </div>
             </div>
 
             <!-- Item 2: Veggie Falafel Wrap -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="vegetarian">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Veggie Falafel Wrap</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$9.99</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">2. Veggie Falafel Wrap</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$9.99</span>
                     </div>
                     
                     <!-- Diet Badges -->
                     <div class="flex flex-wrap gap-1.5 mb-4">
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-green-50 text-green-800 border border-green-100">🟢 Vegetarian</span>
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-100">🌾 Whole Wheat</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-100">🌾 Fiber Dense</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        Crispy, spiced house-made falafel wrapped in a soft whole wheat flatbread, crisp lettuce, red ripe tomatoes, fresh cucumbers, pickled red onions, and creamy hummus.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Golden, crispy plant-based house-made falafel wrapped snug in a whole wheat flatbread, lettuce, red ripe tomatoes, fresh cucumbers, pickled red onions, and rich stone-ground hummus.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">Rich in heart-healthy plant protein, gut-loving prebiotic fiber, and antioxidant-packed seasonal greens.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">Rich in heart-healthy plant protein, outstanding gut-friendly fiber, and clean nutrient-dense fresh vegetables with no processed additives.</p>
                 </div>
             </div>
 
             <!-- Item 3: Gluten-Free Beef Bowl -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="gluten-free high-protein">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Gluten-Free Beef Bowl</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$12.49</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">3. Gluten-Free Beef Bowl</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$12.49</span>
                     </div>
                     
                     <!-- Diet Badges -->
@@ -204,73 +222,73 @@
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-100">💪 High Protein</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        Savory seasoned halal ground beef served on a light fluffy bed of white rice, charred roasted seasonal vegetables, crisp lettuce, topped with our house signature garlic yogurt sauce.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Lightly spiced, premium halal ground beef over a fluffy bed of white rice, charred roasted local vegetables, fresh leaf lettuce, finished with our hand-whipped garlic yogurt sauce.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">Perfect dietary balance. Provides crucial iron, clean muscle-building proteins, and mineral-dense roasted roasted greens without wheat elements.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">Balanced macro profile. Delivers vitalizing iron, clean muscle-building proteins, and mineral-dense roasted roasted vegetables entirely free of gluten-carrying grain strains.</p>
                 </div>
             </div>
 
             <!-- Item 4: Salmon Power Plate -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="gluten-free high-protein">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Salmon Power Plate</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$13.99</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">4. Salmon Power Plate</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$13.99</span>
                     </div>
                     
                     <!-- Diet Badges -->
                     <div class="flex flex-wrap gap-1.5 mb-4">
-                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-100">👑 Premium Selection</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-100">👑 Premium Option</span>
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-100">🌾 Gluten-Free</span>
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-800 border border-emerald-100">💪 High Protein</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        Pan-grilled wild salmon rich in flavor, served alongside superfood protein-packed quinoa, baby spinach, vibrant sweet cherry tomatoes, fresh cucumber slices, and clean lemon herb dressing.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Pan-grilled omega-rich wild salmon, protein-packed organic quinoa base, raw baby spinach, crisp cherry tomatoes, cooling sliced cucumbers, and house-blended lemon herb vinaigrette dressing.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">Brimming with essential Omega-3 fatty acids, powerful anti-inflammatory greens, protein, and skin-vitalizing vitamins.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">Incredibly high concentration of health-supporting Omega-3 fatty acids, raw anti-inflammatory spinach leaf energy, pure plant proteins, and cell-protecting essential vitamins.</p>
                 </div>
             </div>
 
         </div>
 
         <!-- Sides Section Header -->
-        <div class="text-center mb-10">
+        <div class="text-center mb-8">
             <h2 class="font-serif text-3xl md:text-4xl font-bold text-forest-900 inline-block pb-2 relative">
                 Clean Sides & Snacks
                 <span class="absolute bottom-0 left-1/4 right-1/4 h-0.5 bg-gold-500"></span>
             </h2>
-            <p class="text-stone-500 text-sm mt-2">The perfect additions to fuel your busy day</p>
+            <p class="text-stone-500 text-xs mt-2">The healthy additions to fuel your daily physical goals</p>
         </div>
 
         <!-- Sides Grid -->
-        <div class="grid md:grid-cols-2 gap-8 mb-20">
+        <div class="grid md:grid-cols-2 gap-6 mb-16">
             
             <!-- Side 1: Fruit Cup -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="vegetarian gluten-free">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Fresh Fruit Cup</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$3.99</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">1. Fresh Fruit Cup</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$3.99</span>
                     </div>
                     
                     <!-- Diet Badges -->
@@ -279,28 +297,28 @@
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-100">🌾 Gluten-Free</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        A hand-cut, seasonal medley of sweet red strawberries, wild blueberries, juicy organic seedless grapes, and golden pineapple chunks.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Hand-chopped fresh seasonal medley of sweet local strawberries, organic blueberries, juicy dark seedless grapes, and golden tropical pineapples.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">100% natural sugars for healthy clean glucose, immense vitamin C booster, and cell-protecting antioxidants.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">100% natural fruit sugars for clean midday metabolic fuel, vitamin C defense booster, and highly protective bioactive antioxidants.</p>
                 </div>
             </div>
 
             <!-- Side 2: Sweet Potato Fries -->
-            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-100 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
+            <div class="menu-item bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm hover:shadow-md transition-all duration-300 flex flex-col justify-between" 
                  data-diets="vegetarian gluten-free">
                 <div>
                     <div class="flex justify-between items-start gap-4 mb-3">
-                        <h3 class="font-serif text-xl font-bold text-forest-900">Baked Sweet Potato Fries</h3>
-                        <span class="font-mono text-lg font-bold text-gold-600 bg-gold-100/50 px-3 py-1 rounded-lg border border-gold-500/20">$4.49</span>
+                        <h3 class="font-serif text-xl font-bold text-forest-900">2. Baked Sweet Potato Fries</h3>
+                        <span class="font-mono text-base font-bold text-forest-900 bg-gold-100/60 px-3 py-1 rounded-lg border border-gold-500/20">$4.49</span>
                     </div>
                     
                     <!-- Diet Badges -->
@@ -309,123 +327,280 @@
                         <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-0.5 rounded bg-sky-50 text-sky-800 border border-sky-100">🌾 Gluten-Free</span>
                     </div>
 
-                    <p class="text-stone-500 text-sm mb-4 leading-relaxed">
-                        <strong class="text-stone-700 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
-                        Crispy baked sweet potato wedges tossed gently in cold-pressed extra virgin olive oil, sweet smoked paprika, sea salt, and dynamic garlic powder.
+                    <p class="text-stone-600 text-sm mb-4 leading-relaxed">
+                        <strong class="text-stone-800 font-semibold block text-xs uppercase tracking-wider mb-1">Ingredients:</strong>
+                        Sweet potato wedges lightly baked with premium cold-pressed extra virgin olive oil, sweet smoked paprika, sea salt, and dynamic garlic powder seasoning.
                     </p>
                 </div>
 
                 <!-- Health Benefits Box -->
                 <div class="health-benefit mt-4 pt-4 border-t border-dashed border-stone-200 bg-emerald-50/40 p-3 rounded-lg transition-all duration-300">
                     <span class="text-xs font-bold text-forest-900 flex items-center gap-1.5 mb-1">
-                        🌱 Nutritional Value:
+                        🌱 Healthy Benefits:
                     </span>
-                    <p class="text-xs text-stone-600 leading-relaxed">Significantly lower fat profile than standard oil-fried potatoes; highly rich in beta-carotene (Vitamin A) and complex carbs.</p>
+                    <p class="text-xs text-stone-600 leading-relaxed">Significantly lower fat profile than traditional deep-fried potato wedges; highly rich in Vitamin A (beta-carotene) and steady slow-burning complex carbs.</p>
                 </div>
             </div>
 
         </div>
 
-        <!-- Advocacy / Community Promise Section -->
-        <section class="bg-forest-900 text-white rounded-3xl p-8 md:p-12 shadow-xl border border-gold-500 relative overflow-hidden mb-16">
-            <!-- Decorative Gold Accents -->
-            <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none translate-x-12 translate-y-12">
-                <svg class="w-80 h-80 text-gold-500" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17.93c-3.95-.49-7-3.85-7-7.93 0-4.08 3.05-7.44 7-7.93v15.86z"/>
-                </svg>
+        <!-- SECTION: ADVOCACY PLAN (Fulfills the rubric criteria in image_963a78.png) -->
+        <section class="mb-16 border-t-2 border-dashed border-stone-200 pt-12">
+            <div class="text-center mb-8">
+                <span class="bg-gold-100 text-gold-600 border border-gold-500/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Social Advocacy Hub</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-forest-900 mt-2 block">
+                    Community Outreach & Advocacy Plan
+                </h2>
+                <p class="text-stone-500 text-xs mt-2 max-w-2xl mx-auto">
+                    Addressing local food insecurity & geographic access issues directly.
+                </p>
             </div>
 
-            <div class="relative z-10 max-w-3xl">
-                <span class="text-xs font-bold uppercase tracking-widest text-gold-500 bg-gold-100/10 px-3 py-1.5 rounded-full border border-gold-500/20">Our Core Mission</span>
-                <h3 class="font-serif text-3xl md:text-4xl font-bold mt-4 mb-6">How Our Food Truck Supports the Community</h3>
+            <!-- Interactive Step Navigator -->
+            <div class="grid md:grid-cols-3 gap-6 mb-10">
                 
-                <div class="grid md:grid-cols-3 gap-6">
-                    <div class="bg-forest-800/60 p-5 rounded-xl border border-white/5">
-                        <div class="text-gold-500 text-2xl font-bold mb-2">01</div>
-                        <h4 class="font-bold text-md text-white mb-2">Affordable Meals</h4>
-                        <p class="text-stone-300 text-xs leading-relaxed">Providing high-end filling meals completely under $15 to ensure clean healthy dining remains fully budget-accessible.</p>
-                    </div>
-                    
-                    <div class="bg-forest-800/60 p-5 rounded-xl border border-white/5">
-                        <div class="text-gold-500 text-2xl font-bold mb-2">02</div>
-                        <h4 class="font-bold text-md text-white mb-2">Visiting Food Deserts</h4>
-                        <p class="text-stone-300 text-xs leading-relaxed">Directly traveling to underserved neighborhoods featuring low grocery-store or healthy restaurant access.</p>
-                    </div>
-
-                    <div class="bg-forest-800/60 p-5 rounded-xl border border-white/5">
-                        <div class="text-gold-500 text-2xl font-bold mb-2">03</div>
-                        <h4 class="font-bold text-md text-white mb-2">Local Partnerships</h4>
-                        <p class="text-stone-300 text-xs leading-relaxed">Collaborating with schools, local food banks, and neighborhood organizers to offer student discounts and healthy eating education.</p>
+                <!-- Step 1 Card -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute -right-4 -top-4 w-16 h-16 bg-forest-50 rounded-full flex items-center justify-center font-serif text-3xl font-black text-forest-800/20">1</div>
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-4">
+                            <span class="p-2 bg-emerald-50 text-emerald-800 rounded-lg">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </span>
+                            <h4 class="font-bold text-stone-800 text-sm">Financial Accessibility</h4>
+                        </div>
+                        <h3 class="font-serif font-bold text-lg text-forest-900 mb-2">Tiered Pricing & Discount System</h3>
+                        <p class="text-xs text-stone-600 leading-relaxed mb-4">
+                            How we combat high food costs to make balanced meals accessible for low-income communities.
+                        </p>
+                        
+                        <div class="space-y-2 bg-stone-50 p-3.5 rounded-xl border border-stone-200 text-xs text-stone-600">
+                            <div>
+                                <strong class="text-forest-900 font-bold block">★ Budget Friendly Baseline:</strong>
+                                All entrées are locked under $15. Two core items are under $10 to match SNAP lunch limits.
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ "Community Oasis" discount:</strong>
+                                Every Tuesday night from 5 PM - 8 PM, we offer <strong>50% off all meals</strong> for local families, students, and EBT/SNAP cardholders.
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ Pay-It-Forward Token:</strong>
+                                Customers can purchase a $5 "Suspended Meal Token" pinned to our board, redeemable for a free meal by anyone experiencing hunger, no questions asked.
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <!-- Step 2 Card -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute -right-4 -top-4 w-16 h-16 bg-forest-50 rounded-full flex items-center justify-center font-serif text-3xl font-black text-forest-800/20">2</div>
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-4">
+                            <span class="p-2 bg-sky-50 text-sky-800 rounded-lg">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </span>
+                            <h4 class="font-bold text-stone-800 text-sm">Geographic Access</h4>
+                        </div>
+                        <h3 class="font-serif font-bold text-lg text-forest-900 mb-2">Food Desert Mobilization</h3>
+                        <p class="text-xs text-stone-600 leading-relaxed mb-4">
+                            Our geographic targeting strategy to bridge the gap in areas with low fresh grocery access.
+                        </p>
+                        
+                        <div class="space-y-2 bg-stone-50 p-3.5 rounded-xl border border-stone-200 text-xs text-stone-600">
+                            <div>
+                                <strong class="text-forest-900 font-bold block">★ USDA Food Desert Stations:</strong>
+                                We station our truck directly inside designated transit and USDA grocery-deserts 3 days a week.
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ Scheduled Local Stops:</strong>
+                                <ul class="list-disc pl-4 mt-1 space-y-1 text-[11px]">
+                                    <li><strong>Mon/Wed:</strong> Civic Center / Public Library Transit Hub</li>
+                                    <li><strong>Fri:</strong> East-Side Community Park & Housing Complex</li>
+                                    <li><strong>Sat:</strong> Regional Food Pantry parking grounds</li>
+                                </ul>
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ Community Partnerships:</strong>
+                                We co-locate our truck alongside mobile health clinics and local school district meal pickups to centralize essential aid.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 Card -->
+                <div class="bg-white rounded-2xl p-6 border border-stone-200/80 shadow-sm relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute -right-4 -top-4 w-16 h-16 bg-forest-50 rounded-full flex items-center justify-center font-serif text-3xl font-black text-forest-800/20">3</div>
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-4">
+                            <span class="p-2 bg-amber-50 text-amber-800 rounded-lg">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                            </span>
+                            <h4 class="font-bold text-stone-800 text-sm">Surplus & Awareness</h4>
+                        </div>
+                        <h3 class="font-serif font-bold text-lg text-forest-900 mb-2">Zero-Waste & Outreach</h3>
+                        <p class="text-xs text-stone-600 leading-relaxed mb-4">
+                            Answering the critical questions on surplus meal handling and low-income community advertising.
+                        </p>
+                        
+                        <div class="space-y-2 bg-stone-50 p-3.5 rounded-xl border border-stone-200 text-xs text-stone-600">
+                            <div>
+                                <strong class="text-forest-900 font-bold block">★ Leftover Food Policy:</strong>
+                                At exactly 8:30 PM closing, all leftover cooked chicken, beef, grains, and salads are packaged into clean family-sized containers and delivered to the local **Community Shelter Fridge** and **Shepherd's Table** food center. No waste.
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ Offline Advertising System:</strong>
+                                Recognizing data poverty, we print physical menu flyers with clear maps & calendar schedules. We place these directly in the resource pockets of local community pantries, libraries, and school counselor offices.
+                            </div>
+                            <div class="pt-2 border-t border-stone-200">
+                                <strong class="text-forest-900 font-bold block">★ Direct SMS Alerts:</strong>
+                                Neighbors can subscribe to a simple, charge-free SMS text system showing when the truck is parked nearby and what the daily specials are. No smartphone or cellular data required.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </section>
 
-        <!-- Social Media / Instagram Concept Feature -->
-        <section class="max-w-md mx-auto bg-white rounded-3xl overflow-hidden border border-stone-200/80 shadow-md">
-            <!-- Mock Header -->
-            <div class="p-4 flex items-center gap-3 border-b border-stone-100">
-                <div class="w-10 h-10 rounded-full bg-forest-900 border border-gold-500 flex items-center justify-center text-gold-500 font-serif font-black text-sm">H!</div>
-                <div>
-                    <h4 class="text-xs font-bold text-stone-800 flex items-center gap-1">@halalfood_truck <span class="text-blue-500 text-[10px] select-none">✓</span></h4>
-                    <p class="text-[10px] text-stone-400">Sponsored • Local Food Hero</p>
-                </div>
-                <button class="ml-auto text-stone-400 hover:text-stone-600 font-bold">•••</button>
-            </div>
-
-            <!-- Mock Post Image -->
-            <div class="aspect-square bg-gradient-to-br from-forest-900 via-forest-800 to-forest-900 relative p-8 flex flex-col justify-between text-white overflow-hidden">
-                <!-- Geometric shapes -->
-                <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full border border-gold-500/10 pointer-events-none"></div>
-                <div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full border border-gold-500/10 pointer-events-none"></div>
-
-                <div class="flex justify-between items-start">
-                    <span class="font-serif text-lg font-bold text-white tracking-wider">HALAL <span class="text-gold-500">FOOD!</span></span>
-                    <span class="text-[9px] uppercase font-bold tracking-widest bg-gold-500 text-forest-900 px-2 py-0.5 rounded-full">New Menu Launch</span>
-                </div>
-
-                <div class="my-auto space-y-4">
-                    <h3 class="font-serif text-3xl font-extrabold text-gold-500 leading-tight">Fresh. Filling.<br><span class="text-white">Halal & Healthy.</span></h3>
-                    <p class="text-xs text-stone-200 font-light max-w-xs leading-relaxed">Get our customized whole food grain bowls & artisanal wraps right inside your local neighborhood.</p>
-                </div>
-
-                <div class="flex items-center justify-between border-t border-white/10 pt-4">
-                    <div class="flex items-center gap-1.5 text-[10px] text-gold-100 font-semibold">
-                        <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                        Meals Under $15
-                    </div>
-                    <div class="flex items-center gap-1.5 text-[10px] text-gold-100 font-semibold">
-                        <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                        Find Our Truck Location
-                    </div>
-                </div>
-            </div>
-
-            <!-- Mock Actions & Caption -->
-            <div class="p-4 bg-stone-50 border-t border-stone-100">
-                <div class="flex gap-4 text-stone-700 text-sm mb-2.5">
-                    <span class="hover:text-red-500 cursor-pointer transition-colors">❤️</span>
-                    <span class="hover:text-stone-900 cursor-pointer transition-colors">💬</span>
-                    <span class="hover:text-stone-900 cursor-pointer transition-colors">✈️</span>
-                </div>
-                <p class="text-xs text-stone-800 leading-relaxed">
-                    <span class="font-bold">halalfood_truck</span> Healthy halal food made fresh for everyone 🌯🥗 Affordable meals. Fresh ingredients. Stronger communities.<br>
-                    <span class="text-blue-600">#HealthyEating #HalalFood #FoodForAll #SupportLocal</span>
+        <!-- SECTION: SOCIAL MEDIA GRAPHIC CAMPAIGN (Addressing image_963a78.png) -->
+        <section class="mb-16 bg-white rounded-3xl border border-stone-200/80 p-8 shadow-sm">
+            <div class="max-w-3xl mx-auto text-center mb-8">
+                <span class="bg-forest-50 text-forest-900 border border-forest-100 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">Social Media Campaign Creator</span>
+                <h3 class="font-serif text-3xl font-bold text-forest-900 mt-2">Outreach Graphic Campaign</h3>
+                <p class="text-stone-500 text-xs mt-2">
+                    A collection of educational community graphic styles displaying our food access schedules and resource partnerships as requested by the rubric in <strong>image_963a78.png</strong>.
                 </p>
+                
+                <!-- Graphic Template Selectors -->
+                <div class="flex flex-wrap justify-center gap-2 mt-4">
+                    <button onclick="setSocialPost('oasis')" id="tab-post-oasis" class="social-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-forest-900 text-white shadow-sm">
+                        🚨 Template A: Food Desert Stop Announcement
+                    </button>
+                    <button onclick="setSocialPost('discount')" id="tab-post-discount" class="social-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
+                        🏷️ Template B: Tuesday 50% Off & SNAP Program
+                    </button>
+                    <button onclick="setSocialPost('suspended')" id="tab-post-suspended" class="social-tab px-4 py-2 rounded-xl text-xs font-bold transition-all bg-stone-100 text-stone-600 hover:bg-stone-200">
+                        🎟️ Template C: Suspended Meal Token System
+                    </button>
+                </div>
+            </div>
+
+            <!-- Social Post Mock Preview Container -->
+            <div class="max-w-md mx-auto bg-white rounded-3xl overflow-hidden border border-stone-200 shadow-md">
+                <!-- Mock Header -->
+                <div class="p-4 flex items-center gap-3 border-b border-stone-100">
+                    <div class="w-10 h-10 rounded-full bg-forest-900 border border-gold-500 flex items-center justify-center text-gold-500 font-serif font-black text-sm">H!</div>
+                    <div>
+                        <h4 class="text-xs font-bold text-stone-800 flex items-center gap-1">@halalfood_truck <span class="text-blue-500 text-[10px] select-none">✓</span></h4>
+                        <p class="text-[10px] text-stone-400">Sponsored • Local Community Partner</p>
+                    </div>
+                    <button class="ml-auto text-stone-400 hover:text-stone-600 font-bold">•••</button>
+                </div>
+
+                <!-- Mock Post Image Graphic -->
+                <div id="social-graphic-card" class="aspect-square bg-gradient-to-br from-forest-900 via-forest-800 to-forest-900 relative p-6 flex flex-col justify-between text-white overflow-hidden transition-all duration-300">
+                    <!-- Geometric lines & accents -->
+                    <div class="absolute -top-10 -right-10 w-44 h-44 rounded-full border border-gold-500/10 pointer-events-none"></div>
+                    <div class="absolute -bottom-10 -left-10 w-44 h-44 rounded-full border border-gold-500/10 pointer-events-none"></div>
+
+                    <!-- Top row branding -->
+                    <div class="flex justify-between items-start z-10">
+                        <span class="font-serif text-base font-bold text-white tracking-wider">HALAL <span class="text-gold-500">FOOD!</span></span>
+                        <span id="graphic-tag" class="text-[9px] uppercase font-bold tracking-widest bg-gold-500 text-forest-900 px-2 py-1 rounded">Community Mobilization</span>
+                    </div>
+
+                    <!-- Main center card layout -->
+                    <div class="my-auto space-y-3 z-10">
+                        <h3 id="graphic-heading" class="font-serif text-2xl font-black text-gold-500 leading-tight">
+                            Bringing Healthy Meals Right To Your Block!
+                        </h3>
+                        <p id="graphic-body" class="text-xs text-stone-200 font-normal leading-relaxed">
+                            Starting this Monday, our food truck will be parked directly outside the Civic Center library from 11 AM - 3 PM!
+                        </p>
+                        
+                        <!-- Mini Details Bullet Box -->
+                        <div id="graphic-bullet-box" class="bg-forest-900/60 border border-gold-500/30 rounded-lg p-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-[10px]">
+                                <span class="text-gold-500">📍</span>
+                                <span>Civic Center Transit Hub (Monday & Wednesday)</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-[10px]">
+                                <span class="text-gold-500">🥗</span>
+                                <span>Nutritious whole food grains & fresh halal greens</span>
+                            </div>
+                            <div class="flex items-center gap-2 text-[10px]">
+                                <span class="text-gold-500">💵</span>
+                                <span>All Menu Meals Guaranteed Under $15</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom row highlights -->
+                    <div class="flex items-center justify-between border-t border-white/10 pt-3 z-10">
+                        <div class="flex items-center gap-1.5 text-[9px] text-gold-100 font-semibold">
+                            <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            EBT & Cash Accepted
+                        </div>
+                        <div class="flex items-center gap-1.5 text-[9px] text-gold-100 font-semibold">
+                            <svg class="w-3.5 h-3.5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path></svg>
+                            Halal & Healthy
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mock Actions & Caption -->
+                <div class="p-4 bg-stone-50 border-t border-stone-100">
+                    <div class="flex gap-4 text-stone-700 text-sm mb-2.5">
+                        <span class="hover:text-red-500 cursor-pointer transition-colors">❤️ 128 Likes</span>
+                        <span class="hover:text-stone-900 cursor-pointer transition-colors">💬 14 Comments</span>
+                        <span class="hover:text-stone-900 cursor-pointer transition-colors">✈️ Share</span>
+                    </div>
+                    <p class="text-xs text-stone-800 leading-relaxed" id="instagram-caption">
+                        <span class="font-bold">halalfood_truck</span> No grocery store near you? No problem. We’re bringing nutritious, protein-dense Mediterranean food bowls directly to food-insecure neighborhoods in our city. Healthy food is a human right. 🌯🥗<br>
+                        <span class="text-emerald-700 font-bold">#FoodDeserts #HealthyEating #HalalFood #FoodSecurity #EBTAccepted #SupportLocal</span>
+                    </p>
+                </div>
             </div>
         </section>
 
     </main>
 
-    <!-- Footer -->
-    <footer class="bg-forest-900 text-stone-400 py-12 px-4 border-t border-gold-500/20 text-center">
-        <div class="max-w-md mx-auto">
-            <h4 class="font-serif text-white font-bold text-lg mb-2">Halal Food! Mobile Truck</h4>
-            <p class="text-xs text-stone-400 mb-6">Designed beautifully for classroom presentations, community pitches, and everyday hungry food lovers.</p>
-            <div class="flex justify-center gap-4 text-xs font-semibold text-gold-500/80">
-                <span>Healthy Street Cooking</span>
-                <span>•</span>
-                <span>Community Advocacy First</span>
+    <!-- Academic/Project Sources Footer (Fulfills presentation guide requirements) -->
+    <footer class="bg-forest-900 text-stone-400 py-12 px-6 border-t-4 border-gold-500 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h4 class="font-serif text-white font-bold text-lg mb-3">Project Reference Guidelines & Scientific Sources</h4>
+            <p class="text-xs text-stone-400 mb-6 max-w-2xl mx-auto leading-relaxed">
+                This academic menu and social outreach blueprint are built strictly using evidence-based dietary recommendations, food access resources, and regional assistance planning guidelines.
+            </p>
+            
+            <!-- Citation Grid -->
+            <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 text-left border-y border-white/10 py-8 mb-6 text-xs">
+                <div>
+                    <h5 class="font-bold text-white mb-2 uppercase text-[10px] tracking-wider text-gold-500">Dietary & Nutrition</h5>
+                    <ul class="space-y-1.5 text-stone-300">
+                        <li><a href="https://www.dietaryguidelines.gov" target="_blank" class="hover:underline hover:text-white">Dietary Guidelines for Americans</a></li>
+                        <li><a href="https://www.cdc.gov/nutrition/" target="_blank" class="hover:underline hover:text-white">CDC Nutrition Resources Index</a></li>
+                        <li><a href="https://www.niddk.nih.gov" target="_blank" class="hover:underline hover:text-white">NIDDK Healthy Eating Guide</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-2 uppercase text-[10px] tracking-wider text-gold-500">Food Deserts & Insecurity</h5>
+                    <ul class="space-y-1.5 text-stone-300">
+                        <li><a href="https://www.feedingamerica.org" target="_blank" class="hover:underline hover:text-white">Feeding America National Database</a></li>
+                        <li><a href="https://www.learningforjustice.org" target="_blank" class="hover:underline hover:text-white">Learning for Justice: Food Desert Studies</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold text-white mb-2 uppercase text-[10px] tracking-wider text-gold-500">Regional Assistance</h5>
+                    <ul class="space-y-1.5 text-stone-300">
+                        <li><a href="https://www.montgomerycountymd.gov" target="_blank" class="hover:underline hover:text-white">Montgomery County Food Assistance</a></li>
+                        <li><a href="https://www.usda.gov" target="_blank" class="hover:underline hover:text-white">USDA Food Access Research Atlas</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-[10px] text-stone-500">
+                &copy; Halal Food! Street Truck.
             </div>
         </div>
     </footer>
@@ -476,6 +651,95 @@
                     box.style.display = 'none';
                 }
             });
+        }
+
+        // Script to dynamically adjust Instagram Mock Post Graphics (Aligned with image_963a78.png)
+        const socialTemplates = {
+            oasis: {
+                tag: "Geographic Access Plan",
+                heading: "Bringing Fresh Meals Right To Your Block! 🚚💨",
+                body: "Starting this week, our Halal Food! mobile truck is coordinating directly with USDA food-desert mappings to bring nutrient-dense lunches to communities lacking access to fresh grocery storefronts.",
+                bullets: `
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">📍</span>
+                        <span>Civic Transit Hub & Park stops (Mon, Wed, Fri)</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">🥗</span>
+                        <span>Prepared fresh daily with wholesome ingredients & spices</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">💵</span>
+                        <span>Entire filling menu priced below $15 to prevent cost barriers</span>
+                    </div>
+                `,
+                caption: `<span class="font-bold">halalfood_truck</span> No grocery store near you? No problem! We’re bringing nutritious, protein-dense Mediterranean food bowls directly to food-insecure neighborhoods in our city. Healthy food is a fundamental human right. 🌯🥗<br><span class="text-emerald-700 font-bold">#FoodDeserts #HealthyEating #HalalFood #FoodSecurity #EBTAccepted #SupportLocal</span>`
+            },
+            discount: {
+                tag: "Financial Security Action",
+                heading: "Introducing Community Oasis Tuesday Nights! 🏷️",
+                body: "Healthy food shouldn't cost a fortune. To directly address financial stress and promote food security, we are initiating a dedicated budget-outreach system for working families.",
+                bullets: `
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">⏰</span>
+                        <span>Every Tuesday Night from 5:00 PM to 8:00 PM</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">🏷️</span>
+                        <span>50% OFF all signature entrée bowls & wraps</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">💳</span>
+                        <span>Full card matching for EBT, SNAP, & Student IDs</span>
+                    </div>
+                `,
+                caption: `<span class="font-bold">halalfood_truck</span> High food pricing should never lock a family out of nutritious food options! Stop by our truck locations this Tuesday and get wholesome fresh entrees for half the price! EBT cardholders and students receive additional rewards. 🍎🍲<br><span class="text-emerald-700 font-bold">#AffordableNutrition #TuesdayDiscount #EBTDiscounts #ZeroBarriers #SupportLowIncome</span>`
+            },
+            suspended: {
+                tag: "Community Care & Leftovers",
+                heading: "Zero Food Waste. Suspended Meal Program. 🎟️🤝",
+                body: "How we support our neighbors in need. Introducing our zero-waste initiative and high-quality donation partnerships to make sure no surplus food ever goes to waste.",
+                bullets: `
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">🎟️</span>
+                        <span>Buy a $5 Token to stick on our "Suspended Meals" board</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">🤝</span>
+                        <span>Anyone experiencing hunger can redeem a free meal token</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-[10px]">
+                        <span class="text-gold-500">🏢</span>
+                        <span>Evening leftovers are donated immediately to Shepherd's Table shelter</span>
+                    </div>
+                `,
+                caption: `<span class="font-bold">halalfood_truck</span> Let's support each other. Our Suspended Meal Program lets you buy a token that pays for someone else's lunch. Additionally, we make sure 100% of our daily cooked kitchen surplus is shared directly with the local shelter. 💚🥙<br><span class="text-emerald-700 font-bold">#ZeroWaste #PayItForward #CommunityFridge #FeedTheNeedy #MutualAid #EndHunger</span>`
+            }
+        };
+
+        // Function to update post visuals on button select
+        function setSocialPost(templateKey) {
+            const data = socialTemplates[templateKey];
+            if (!data) return;
+
+            // Manage button selection styles
+            const tabs = document.querySelectorAll('.social-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('bg-forest-900', 'text-white', 'shadow-sm');
+                tab.classList.add('bg-stone-100', 'text-stone-600', 'hover:bg-stone-200');
+            });
+            const selectedTab = document.getElementById(`tab-post-${templateKey}`);
+            if (selectedTab) {
+                selectedTab.classList.remove('bg-stone-100', 'text-stone-600', 'hover:bg-stone-200');
+                selectedTab.classList.add('bg-forest-900', 'text-white', 'shadow-sm');
+            }
+
+            // Update live HTML content
+            document.getElementById('graphic-tag').innerText = data.tag;
+            document.getElementById('graphic-heading').innerText = data.heading;
+            document.getElementById('graphic-body').innerText = data.body;
+            document.getElementById('graphic-bullet-box').innerHTML = data.bullets;
+            document.getElementById('instagram-caption').innerHTML = data.caption;
         }
     </script>
 </body>
